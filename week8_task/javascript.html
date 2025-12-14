@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Tutorial Week 8</title>
+</head>
+<body>
+
+	<h2>Change Content</h2>
+	
+	<p id="text1">Welcome to my page</p>
+	<button type="button" onclick='document.getElementById("text1").innerHTML="I love to learn web design"'>Click Me</button>
+
+	<h2>Change Text Style</h2>
+
+	<p id="style1">Hello! Welcome to Faculty of Information Management</p>
+	<script>
+		function myText()
+		{
+			document.getElementById("style1").style.fontSize="25px";
+			document.getElementById("style1").style.fontFamily="Courier New";
+			document.getElementById("style1").style.color="blue";
+			document.getElementById("style1").style.backgroundColor="yellow";
+		}
+	</script>
+
+	<button type="button" onclick="myText()">Change the text</button>
+
+	<h2>Change Image</h2>
+
+	<script>
+		function lock(a)
+		{
+			var pic;
+			if (a==2)
+			{
+				pic="image/padlock.png"
+			}
+			else
+			{
+				pic="image/lock.png"
+			}
+			document.getElementById('gambar').src=pic;
+		}
+	</script>
+
+	<img src="image/padlock.png" width="70px" height="100px" id="gambar">
+	<p>
+		<button type="button" onclick="lock(2)">Locked</button>
+		<button type="button" onclick="lock(1)">Unlocked</button>
+	</p>
+
+	<h2>Alert Box</h2>
+
+	<script>
+		{
+			alert(""Assalamualaikum". \n Selamat datang ke kelas IMS456. \n Semoga kita beroleh ilmu bermanfaat")
+		}
+	</script>
+
+	<h2>KLCC Location</h2>
+
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7967.529675158084!2d101.71401304999999!3d3.15659345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc37d1676c29fd%3A0xa4390cc23436018!2sKuala%20Lumpur%20City%20Centre%2C%2050450%20Kuala%20Lumpur%2C%20Federal%20Territory%20of%20Kuala%20Lumpur!5e0!3m2!1sen!2smy!4v1765089420894!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</body>
+</html>
